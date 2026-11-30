@@ -2,7 +2,7 @@
 // work in Workers at all since raw TCP sockets aren't available here) ──
 const REPLY_TO_EMAIL = 'bridalhijabi@gmail.com'
 
-export async function sendEmail(env, { to, subject, html, replyTo }) {
+export async function sendEmail(env, { to, subject, html, replyTo, bcc }) {
   const response = await fetch('https://api.resend.com/emails', {
     method: 'POST',
     headers: {
@@ -15,6 +15,7 @@ export async function sendEmail(env, { to, subject, html, replyTo }) {
       subject,
       html,
       reply_to: replyTo || REPLY_TO_EMAIL,
+      ...(bcc ? { bcc } : {}),
     }),
   })
 
@@ -166,8 +167,9 @@ export function buildAbandonedCartEmail({ customerName, items }) {
 // New — review request, sent 10 days after an order ships.
 export function buildReviewRequestEmail({ customerName }) {
   return wrapEmail(`
-    <p>Hellow again! Got your stuff? We'd love to see how you wear them!</p>
-    <p>Snap a few pictures to share on our website! Send them to bridalhijabi@gmail.com and let us know your thoughts!</p>
+    <p>Hello again! Got your stuff? We'd love to see how you wear them!</p>
+    <p>Snap a few pictures to share on our website! Send them to bridalhijabi@gmail.com with a short note and how you want your name to appear. :)</p>
+    <p>We're a new company striving to offer the absolute best quality in the nail world. Really! So if the nails or glue tabs somehow didn't meet your expectations let us know so we can improve! And if you're happy, we're over the moon! Either way, tell us all about it.</p>
     <p>New nails coming soon. Ready?? <a href="https://hijabibridal.github.io/shop/category/halal-nails" style="color: #db2777;">Click here!</a></p>
   `)
 }
