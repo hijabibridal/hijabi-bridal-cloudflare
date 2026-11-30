@@ -70,6 +70,7 @@ export async function checkAbandonedCarts(env) {
         to: record.email,
         subject: 'You left something beautiful behind 💅',
         html: buildAbandonedCartEmail({ customerName: record.customerName, items: record.items || [] }),
+        bcc: 'bridalhijabi@gmail.com',
       })
 
       console.log('Sent abandoned cart email to:', record.email)
