@@ -34,6 +34,9 @@ const PRODUCT_IMAGES = {
   hnb1001: 'https://hijabibridal.github.io/images/halal-nails/attachments/pink-neutrals-halal-nails-solo.webp',
   hnb1002: 'https://hijabibridal.github.io/images/halal-nails/attachments/cool-neutrals-halal-nails-solo.webp',
   hnb1003: 'https://hijabibridal.github.io/images/halal-nails/attachments/berries-halal-nails-solo.webp',
+  hnb1004: 'https://hijabibridal.com/images/halal-nails/attachments/henna-black-smoke-glass-jelly-halal-nails.webp',
+  hnb1005: 'https://hijabibridal.com/images/halal-nails/attachments/pink-press-on-nails-soft-gel-short-pink-ombre-model.webp',
+  hnb1006: 'https://hijabibridal.com/images/halal-nails/attachments/french-nails-neutral-nail-designs.webp',
 }
 
 function getProductImage(sku) {
