@@ -37,6 +37,7 @@ const PRODUCT_IMAGES = {
   hnb1004: 'https://hijabibridal.com/images/halal-nails/attachments/henna-black-smoke-glass-jelly-halal-nails.webp',
   hnb1005: 'https://hijabibridal.com/images/halal-nails/attachments/pink-press-on-nails-soft-gel-short-pink-ombre-model.webp',
   hnb1006: 'https://hijabibridal.com/images/halal-nails/attachments/french-nails-neutral-nail-designs.webp',
+  hnb1007: 'https://hijabibridal.com/images/halal-nails/attachments/halal-nails-ramadan-night-garden-green-cat-eye.webp',
 }
 
 function getProductImage(sku) {
